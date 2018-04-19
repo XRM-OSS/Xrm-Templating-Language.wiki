@@ -14,7 +14,9 @@ Click on "Create New" and select contact as entity and create as message.
 
 ## Enter the following information
 Target Field: salutation
+
 Execution Criteria: IsEqual ( Value ("oss_languageid.oss_isocode"), "de-DE" )
+
 Template: ${{If ( IsEqual ( Value ( "gendercode" ), 1 ), "Sehr geehrter Herr ", "Sehr geehrte Frau ")}} ${{Value("lastname")}}
 
 ## Select a test record
